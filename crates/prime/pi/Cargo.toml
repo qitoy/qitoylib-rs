@@ -2,6 +2,7 @@
 name = "qitoy-prime-pi"
 version.workspace = true
 edition.workspace = true
+license.workspace = true
 
 [package.metadata.cargo-compete.example]
 pi.problem = "https://judge.yosupo.jp/problem/counting_primes"

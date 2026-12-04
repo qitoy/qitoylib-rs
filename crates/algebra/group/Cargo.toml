@@ -2,6 +2,7 @@
 name = "qitoy-group"
 version.workspace = true
 edition.workspace = true
+license.workspace = true
 
 [dependencies]
 ac-library-rs.workspace = true

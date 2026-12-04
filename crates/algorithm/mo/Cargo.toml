@@ -2,6 +2,7 @@
 name = "qitoy-mo"
 version.workspace = true
 edition.workspace = true
+license.workspace = true
 
 [package.metadata.cargo-compete.example]
 mo_algorithm.problem = "https://judge.yosupo.jp/problem/static_range_inversions_query"

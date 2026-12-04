@@ -2,6 +2,7 @@
 name = "qitoy-math-combi"
 version.workspace = true
 edition.workspace = true
+license.workspace = true
 
 [lib]
 name = "qitoy_combi"

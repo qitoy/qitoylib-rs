@@ -2,6 +2,7 @@
 name = "qitoy-bostan_mori"
 version.workspace = true
 edition.workspace = true
+license.workspace = true
 
 [[example]]
 name = "kth_term_of_linearly_recurrent_sequence"

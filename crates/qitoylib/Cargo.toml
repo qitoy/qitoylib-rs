@@ -2,6 +2,7 @@
 name = "qitoylib"
 version.workspace = true
 edition.workspace = true
+license.workspace = true
 
 [dependencies]
 qitoy-berlekamp_massey.path = "../fps/berlekamp_massey"

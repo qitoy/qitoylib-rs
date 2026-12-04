@@ -17,6 +17,7 @@ members = [
 resolver = "2"
 package.version = "0.1.0"
 package.edition = "2024"
+package.license = "CC0-1.0"
 
 [workspace.dependencies]
 ac-library-rs = "=0.2.0"

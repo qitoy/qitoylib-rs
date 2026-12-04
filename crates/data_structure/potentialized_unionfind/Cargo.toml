@@ -2,6 +2,7 @@
 name = "qitoy-potentialized_unionfind"
 version.workspace = true
 edition.workspace = true
+license.workspace = true
 
 [dependencies]
 qitoy-group = { path = '../../algebra/group' }

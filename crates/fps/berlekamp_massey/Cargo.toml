@@ -2,6 +2,7 @@
 name = "qitoy-berlekamp_massey"
 version.workspace = true
 edition.workspace = true
+license.workspace = true
 
 [[example]]
 name = "find_linear_recurrence"

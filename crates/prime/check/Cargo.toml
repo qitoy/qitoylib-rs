@@ -2,6 +2,7 @@
 name = "qitoy-prime-check"
 version.workspace = true
 edition.workspace = true
+license.workspace = true
 
 [package.metadata.cargo-compete.example]
 primality_test.problem = "https://judge.yosupo.jp/problem/primality_test"

@@ -2,3 +2,4 @@
 name = "qitoy-utils-float2uint"
 version.workspace = true
 edition.workspace = true
+license.workspace = true
